@@ -1,0 +1,30 @@
+# Exercício 3.1 — consulta processual do TRF1
+
+Autor: Kin Modesto Sugai. Pesquisa com apoio do Codex/OpenAI e auditorias externas pelo Gemini. Atualizado em 07/12/2026.
+
+**Estado: nove entregáveis concluídos, incluindo seis rodadas reais de entrevista, blueprint e diagrama. Preparado para avaliação oficial.**
+
+Mantém-se o serviço decidido na tarefa 2.1: consulta pública no PJe de segundo grau do TRF1, pelo portal institucional, por número conhecido, com advogado como consumidor principal. O objetivo inclui andamento e documento relacionado disponível publicamente. As seis decisões da entrevista específica da 3.1 definem sete etapas, camadas e linhas, bifurcação documental, busca voluntária de canais e prioridade dos riscos interpretativos.
+
+## Índice dos nove entregáveis
+
+- [Meta-prompt](A_meta_prompt.md).
+- [Pesquisa inicial do assistente 1 — Codex](B_relatorio_assistente_v1.md).
+- [Primeira auditoria real — Gemini](B_relatorio_auditoria_v1.md).
+- [Pesquisa revisada v2 — Codex](B_relatorio_assistente_v2.md).
+- [Segunda auditoria real — Gemini](B_relatorio_auditoria_v2.md).
+- [Pesquisa final v3 — Codex](B_relatorio_assistente_v3.md).
+- [Entrevista decisória — seis rodadas concluídas](C_grill_transcript.md).
+- [Blueprint AS-IS — cinco camadas, sete etapas, três linhas e fail points](C_blueprint_asis.md).
+- [Diagrama AS-IS — Mermaid com relações explícitas](D_diagrama_asis.md).
+
+## Método e limites
+
+As duas auditorias são respostas reais do Gemini, modo Auto, obtidas em 07/12/2026; a versão exata do modelo não foi exposta. Cada apontamento foi corrigido, defendido ou registrado como aberto nas pesquisas subsequentes. As seis respostas foram dadas individualmente pelo aluno neste chat, depois da pesquisa v3. A entrevista adapta o método `/grill-me`; não se declara execução de skill instalada ou sessão do Claude Code. As decisões da tarefa 2.1 foram apenas contexto, não rodadas desta entrevista.
+
+A tentativa de observação do PJe não exibiu campos úteis no ambiente; não houve pesquisa em autos reais, teste de atendimento ou verificação interna do tribunal. O AS-IS é uma reconstrução documental limitada. D, H, ND e NA distinguem descrição documental, hipótese, não determinado e não aplicável. O destinatário específico da dúvida documental permanece ND. Não se propõe redesenho To-Be nem se classifica restrição legítima como defeito.
+
+## Avaliação
+
+Os arquivos serão validados e submetidos pelo CLI oficial `autograde validar 3.1`, no fluxo de entrega da disciplina solicitado pelo aluno. O resultado será registrado após o retorno do serviço. `.autograde-exercise` contém somente `3.1`, em uma linha.
+
