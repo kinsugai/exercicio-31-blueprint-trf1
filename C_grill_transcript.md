@@ -4,6 +4,8 @@ Aluno: Kin Modesto Sugai. Entrevistador: Codex/OpenAI. Início: 07/12/2026. Cont
 
 Estado: seis rodadas concluídas em 07/12/2026. Nenhuma resposta da tarefa 2.1 é apresentada como rodada desta entrevista. As perguntas estão normalizadas a partir das apresentações no chat, com preservação do sentido e das opções; as seis respostas do aluno estão transcritas literalmente. D1–D6 fundamentam o blueprint e o diagrama finais.
 
+**Atualização após a prévia:** o avaliador não pontuou a entrevista por respostas somente numéricas. Iniciada complementação com justificativas em texto do próprio aluno, uma pergunta por vez. As escolhas e respostas originais abaixo são preservadas; nenhuma justificativa será atribuída ao aluno sem que ele a forneça.
+
 Método: adaptação da entrevista adversarial descrita como `/grill-me` no enunciado, conduzida neste chat, uma pergunta por vez. Não se declara execução de skill instalada nem sessão do Claude Code. A entrevista decide a modelagem acadêmica; não comprova operação interna, vigência normativa ou mensagens efetivas da interface.
 
 ## Contexto herdado e proposta apresentada para decisão
@@ -97,3 +99,9 @@ Opções apresentadas:
 ## Encerramento
 
 As seis respostas foram recebidas individualmente neste chat. O blueprint e o diagrama foram elaborados depois da resposta da rodada 6. D1 fixa as sete etapas; D2 decide a hipótese de triagem abaixo da Linha de Visibilidade; D3 distribui dependências de suporte; D4 exige bifurcação documental; D5 explicita a busca voluntária de canais, com destino documental não determinado; D6 prioriza os riscos de interpretação. A distinção entre evidência documental, hipótese, não determinado e não aplicável foi mantida. As decisões não transformam uma reconstrução documental em observação empírica do tribunal.
+
+## Complementação da rodada 1 — justificativa (aguardando resposta)
+
+**Codex:** Por que você prefere separar “localizar o portal” de “escolher a consulta pública de segundo grau”? Explique, em uma ou duas frases, que dificuldade ou diferença essa separação ajuda a mostrar.
+
+**Aluno:** aguardando resposta.

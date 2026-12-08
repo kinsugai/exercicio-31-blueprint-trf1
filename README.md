@@ -2,7 +2,7 @@
 
 Autor: Kin Modesto Sugai. Pesquisa com apoio do Codex/OpenAI e auditorias externas pelo Gemini. Atualizado em 07/12/2026.
 
-**Estado: nove entregáveis concluídos, incluindo seis rodadas reais de entrevista, blueprint e diagrama. Preparado para avaliação oficial.**
+**Estado: nove artefatos preparados; primeira prévia de 88/100 não submetida. Entrevista em complementação com justificativas do aluno antes da nova avaliação.**
 
 Mantém-se o serviço decidido na tarefa 2.1: consulta pública no PJe de segundo grau do TRF1, pelo portal institucional, por número conhecido, com advogado como consumidor principal. O objetivo inclui andamento e documento relacionado disponível publicamente. As seis decisões da entrevista específica da 3.1 definem sete etapas, camadas e linhas, bifurcação documental, busca voluntária de canais e prioridade dos riscos interpretativos.
 
@@ -26,5 +26,5 @@ A tentativa de observação do PJe não exibiu campos úteis no ambiente; não h
 
 ## Avaliação
 
-Os arquivos serão validados e submetidos pelo CLI oficial `autograde validar 3.1`, no fluxo de entrega da disciplina solicitado pelo aluno. O resultado será registrado após o retorno do serviço. `.autograde-exercise` contém somente `3.1`, em uma linha.
+Primeira prévia: 88/100, sem submissão. O serviço atribuiu pontuação integral às pesquisas, auditorias, blueprint e diagrama; descontou quatro pontos do meta-prompt pela falta de pedidos explícitos sobre normas/evidências e oito da entrevista por respostas somente numéricas. O meta-prompt foi esclarecido com data e a pesquisa recebeu complemento correspondente, sem reescrever o histórico das auditorias. As justificativas serão recebidas diretamente do aluno, sem expansão fictícia das respostas numéricas. Depois será executada nova validação e a submissão oficial. `.autograde-exercise` contém somente `3.1`, em uma linha.
 

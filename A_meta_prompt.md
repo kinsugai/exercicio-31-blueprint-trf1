@@ -24,3 +24,11 @@ Considere o mapa de atores concluído na tarefa 2.1, disponível em https://gith
 
 Peça que a pesquisa da operação atual parta dessas decisões, sem apresentá-las como observação do tribunal. As seis rodadas da entrevista da tarefa 3.1 deverão decidir aspectos próprios do blueprint: decomposição das etapas, fronteira da visibilidade, distribuição entre bastidor e suporte, tratamento de documento restrito, encaminhamento e destaque dos fail points. Os rótulos documentado, hipótese e não determinado devem acompanhar cada operação. Não transforme uma restrição legítima em defeito, uma página de relatório de indisponibilidade em prova de incidente atual, nem uma solicitação de orientação em handoff automático comprovado.
 
+## Precisão adicional após a primeira prévia, em 07/12/2026
+
+Ao elaborar o prompt de pesquisa aprofundada, peça explicitamente a identificação dos **normativos aplicáveis ao serviço** e sua relação com cada etapa e camada do blueprint AS-IS: numeração processual na entrada do critério, publicidade dos dados no resultado e limites de acesso aos documentos. Para cada norma, peça identificação, órgão emissor, versão, alterações e situação de verificação, distinguindo texto vigente conferido, texto histórico e conteúdo indexado não conferido integralmente. Não use a mera identificação de uma norma para afirmar que sua configuração foi observada no PJe.
+
+Peça também **evidências físicas, incluindo artefatos digitais, por etapa**: telas, campos, links, mensagens de resultado/erro, documentos públicos apresentados e eventual resposta de atendimento. Indique quais foram observados diretamente, quais são apenas descritos em orientação institucional histórica e quais continuam não determinados. Não presuma documentos impressos, comprovantes ou protocolos ausentes da pesquisa. Relacione essas evidências às ações do advogado, ao frontstage, ao backstage e aos processos de suporte, sem confundir o artefato percebido com a operação que o produz.
+
+Este esclarecimento é posterior à primeira prévia e orienta a complementação atual da pesquisa; não é apresentado como texto utilizado na pesquisa histórica de outubro.
+
