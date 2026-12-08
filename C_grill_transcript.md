@@ -2,9 +2,9 @@
 
 Aluno: Kin Modesto Sugai. Entrevistador: Codex/OpenAI. Início: 07/12/2026. Contexto: `B_relatorio_assistente_v3.md`, posterior a duas auditorias reais do Gemini.
 
-Estado: seis rodadas concluídas em 07/12/2026. Nenhuma resposta da tarefa 2.1 é apresentada como rodada desta entrevista. As perguntas estão normalizadas a partir das apresentações no chat, com preservação do sentido e das opções; as seis respostas do aluno estão transcritas literalmente. D1–D6 fundamentam o blueprint e o diagrama finais.
+Estado: seis rodadas de escolha e seis complementações com justificativas em texto concluídas em 07/12/2026, em ordem cronológica. Nenhuma resposta da tarefa 2.1 é apresentada como rodada desta entrevista. As perguntas estão normalizadas a partir das apresentações no chat, preservando sentido e opções. As escolhas e as justificativas originais do aluno estão preservadas literalmente; sínteses do Codex estão identificadas como tais. D1–D6 fundamentam o blueprint e o diagrama finais.
 
-**Atualização após a prévia:** o avaliador não pontuou a entrevista por respostas somente numéricas. Iniciada complementação com justificativas em texto do próprio aluno, uma pergunta por vez. As escolhas e respostas originais abaixo são preservadas; nenhuma justificativa será atribuída ao aluno sem que ele a forneça.
+**Atualização após a prévia:** o avaliador não pontuou a entrevista inicial por respostas somente numéricas. Foram então realizadas seis complementações com justificativas em texto do próprio aluno, uma pergunta por vez. As seis perguntas e respostas adicionais aparecem ao final como rodadas 7–12, correspondentes aos complementos 1–6 apresentados no chat. As escolhas originais foram preservadas; nenhuma justificativa foi inventada em substituição às respostas numéricas.
 
 Método: adaptação da entrevista adversarial descrita como `/grill-me` no enunciado, conduzida neste chat, uma pergunta por vez. Não se declara execução de skill instalada nem sessão do Claude Code. A entrevista decide a modelagem acadêmica; não comprova operação interna, vigência normativa ou mensagens efetivas da interface.
 
@@ -100,8 +100,66 @@ Opções apresentadas:
 
 As seis respostas foram recebidas individualmente neste chat. O blueprint e o diagrama foram elaborados depois da resposta da rodada 6. D1 fixa as sete etapas; D2 decide a hipótese de triagem abaixo da Linha de Visibilidade; D3 distribui dependências de suporte; D4 exige bifurcação documental; D5 explicita a busca voluntária de canais, com destino documental não determinado; D6 prioriza os riscos de interpretação. A distinção entre evidência documental, hipótese, não determinado e não aplicável foi mantida. As decisões não transformam uma reconstrução documental em observação empírica do tribunal.
 
-## Complementação da rodada 1 — justificativa (aguardando resposta)
+## Rodada 7 — complemento 1/6: justificativa de D1 (concluída)
 
 **Codex:** Por que você prefere separar “localizar o portal” de “escolher a consulta pública de segundo grau”? Explique, em uma ou duas frases, que dificuldade ou diferença essa separação ajuda a mostrar.
 
-**Aluno:** aguardando resposta.
+**Aluno — orientação original, preservada literalmente:** responda no sentido de que localizar o portal e escolher a consulta pública de segundo grau são duas ações distantes e, colocar as duas juntas pode mais confundir do que otimizar a experiência do usuário
+
+**Resposta redigida pelo Codex a pedido do aluno, com base nessa justificativa:** Localizar o portal e escolher a consulta pública de segundo grau são ações distintas na jornada. Reuni-las em uma única etapa pode confundir o usuário, em vez de otimizar sua experiência; mantê-las separadas torna a navegação e a escolha do canal mais claras.
+
+**Efeito sobre D1:** a separação das etapas passa a ter justificativa expressa fornecida pelo aluno. Trata-se de avaliação de modelagem e experiência pretendida, não de resultado de teste de usabilidade.
+
+## Rodada 8 — complemento 2/6: justificativa de D2 (concluída)
+
+**Codex:** Por que você considera que a interface e a resposta percebida pelo advogado devem ficar no frontstage, enquanto a triagem interna fica no backstage como hipótese? Explique em uma ou duas frases.
+
+**Aluno — resposta original, preservada literalmente:** o frontstage é a interface com que o usuário interage. Desse modo, não faz o menor sentido deixar à mostra a triagem interna do tribunal
+
+**Síntese redigida pelo Codex a partir da resposta:** O frontstage corresponde à interface e às respostas com que o usuário interage. A triagem interna fica abaixo da Linha de Visibilidade, no backstage; como seu funcionamento não foi observado, permanece identificada como hipótese funcional.
+
+**Efeito sobre D2:** a justificativa do aluno fundamenta a separação entre contato percebido e atividade interna. O blueprint torna o bastidor visível para análise, sem afirmar que ele esteja exposto na interface do serviço ou que sua execução concreta tenha sido verificada.
+
+## Rodada 9 — complemento 3/6: justificativa de D3 (concluída)
+
+**Codex:** Por que incluir TI, produção anterior de registros pela unidade judiciária e autoridade judicial e padronização pelo CNJ como dependências na camada de suporte, sem tratá-las como ações novas a cada consulta?
+
+**Aluno — resposta original, preservada literalmente:** porque o usuário não tem o dever de saber qual repartição interna dos órgãos público deve acionar, quando todas as repartições são relacionadas ao suporte
+
+**Síntese redigida pelo Codex a partir da resposta:** O usuário não deve precisar conhecer a divisão interna dos órgãos públicos para procurar atendimento. Na representação da jornada, as atividades internas de suporte devem aparecer como dependências que sustentam a experiência, sem exigir que o usuário compreenda a distribuição administrativa de responsabilidades.
+
+**Efeito sobre D3:** a justificativa reforça a ótica do consumidor e a separação entre a jornada percebida e a organização interna do suporte. Não comprova que todas as repartições tenham a mesma competência ou possam atender qualquer demanda; a distribuição concreta de atribuições continua não verificada. A decisão original de não presumir ações novas de suporte a cada consulta é preservada.
+
+## Rodada 10 — complemento 4/6: justificativa de D4 (concluída)
+
+**Codex:** Por que diferenciar documento não disponível publicamente de falha técnica, mostrando caminhos distintos para acessar o documento ou buscar orientação?
+
+**Aluno — resposta original, preservada literalmente:** porque o documento não publicamente disponível não necessariamente tem o seu status decorrente de uma falha técnica - pode ser simplesmente um documento sigiloso
+
+**Síntese redigida pelo Codex a partir da resposta:** Um documento não disponível publicamente não está necessariamente afetado por uma falha técnica: pode, por exemplo, ter acesso restrito por sigilo. Por isso, o modelo distingue a limitação de acesso da dificuldade técnica e preserva a possibilidade de buscar orientação sobre o documento.
+
+**Efeito sobre D4:** a bifurcação documental recebe justificativa expressa do aluno. O sigilo é apresentado como possibilidade explicativa, não como diagnóstico de um caso concreto; ausência de exposição pública, isoladamente, não comprova seu motivo nem direito de acesso. Mensagens e configuração efetiva do PJe permanecem não determinadas.
+
+## Rodada 11 — complemento 5/6: justificativa de D5 (concluída)
+
+**Codex:** Por que mostrar o advogado procurando os canais pelo portal institucional, sem presumir transferência automática nem atribuir a dúvida documental diretamente a uma repartição específica?
+
+**Aluno — resposta original, preservada literalmente:** porque pode não ser que ele tenha dúvida que foi presumida
+
+**Síntese redigida pelo Codex a partir da resposta:** O advogado pode não ter a dúvida que o modelo presumiria. A busca de orientação deve, portanto, ser opcional e partir da necessidade identificada pelo próprio usuário, sem encaminhamento automático para um problema ou destinatário previamente suposto.
+
+**Efeito sobre D5:** o percurso de busca pelo portal permanece voluntário, condicionado à necessidade de orientação do advogado. A ausência de documento público não implica, por si, dúvida, contato com suporte ou transferência para repartição específica. Não se presume que todos percorram E7 como atendimento; encerrar a consulta também é uma possibilidade.
+
+## Rodada 12 — complemento 6/6: justificativa de D6 (concluída)
+
+**Codex:** Por que você escolheu destacar a dificuldade de interpretar resultados ou documentos não disponíveis? Que consequência esse risco pode ter para o usuário, mesmo sem ter sido observado nesta pesquisa?
+
+**Aluno — resposta original, preservada literalmente:** o usuário pode ficar sem ter acesso aos documentos que deveria ter acesso, gerando uma situação de segunrança da informação - Confidencialidade, integridade e disponibilidade
+
+**Síntese redigida pelo Codex a partir da resposta:** A dificuldade de interpretar o resultado pode levar o usuário a ficar sem acesso a documentos aos quais teria acesso legítimo. O aluno relaciona esse risco à segurança da informação, considerando confidencialidade, integridade e disponibilidade.
+
+**Efeito sobre D6:** FP3 e FP4 permanecem prioritários porque a interpretação pode afetar a continuidade da busca de acesso legítimo. O blueprint deve equilibrar essa preocupação com a preservação do sigilo. Não foi verificado um caso concreto de direito de acesso ou incidente: ausência de exposição pública não comprova, por si, violação de confidencialidade, alteração da integridade ou indisponibilidade indevida. Trata-se de justificativa do risco, sem afirmar comprometimento observado dos três aspectos.
+
+## Encerramento da complementação
+
+As justificativas das rodadas 7–12 foram fornecidas pelo aluno em seis respostas textuais distintas. O texto original está preservado inclusive em grafia e pontuação; a primeira resposta pediu redação a partir de uma razão expressamente fornecida. As sínteses posteriores são identificadas como redação do Codex. O blueprint foi atualizado com essas razões sem atribuir ao aluno as análises metodológicas do assistente ou transformar hipóteses em fatos do serviço.

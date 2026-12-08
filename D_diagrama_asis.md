@@ -1,6 +1,6 @@
 # Diagrama AS-IS — consulta pública do PJe de segundo grau do TRF1
 
-**Autor: Kin Modesto Sugai.** Síntese elaborada com apoio do Codex/OpenAI em 07/12/2026, depois das seis decisões da entrevista. Derivado exclusivamente dos atores, etapas, camadas, exceções e pontos de atenção de [C_blueprint_asis.md](C_blueprint_asis.md).
+**Autor: Kin Modesto Sugai.** Síntese elaborada com apoio do Codex/OpenAI em 07/12/2026, depois das seis decisões da entrevista e atualizada com as seis justificativas textuais adicionais do aluno. Derivado exclusivamente dos atores, etapas, camadas, exceções e pontos de atenção de [C_blueprint_asis.md](C_blueprint_asis.md).
 
 O consumidor é o advogado, com número conhecido, usando o canal público. A jornada está formulada por suas ações; não inclui peticionamento, assinatura, acesso autenticado ou outros graus/sistemas.
 
@@ -101,3 +101,5 @@ As setas contínuas expressam a sequência analítica e os pontos de contato des
 O losango de disponibilidade é uma distinção do modelo, **não uma tela ou mensagem observada**. O ramo de documento não disponível mantém a busca de orientação de D4/D5, com destinatário ND. A seta para o portal representa ação voluntária do advogado; não há transferência automática de dados nem promessa de atendimento pela secretaria ou Ouvidoria. A entrada técnica F3/F5 é distinguida da dúvida documental. Resultado e documento não disponível são os riscos interpretativos priorizados em **D6**, sem ocorrência ou frequência medidas.
 
 Os sete códigos E1–E7 correspondem às colunas do blueprint (**D1**). Os passos auxiliares de abrir documento, procurar canais e encerrar detalham E6/E7 e não acrescentam novas etapas principais nem serviços. Os seis pontos de atenção têm os mesmos identificadores e estatutos do blueprint. Fontes e pendências são as da pesquisa v3 e da matriz; não há novo diagnóstico jurídico, arquitetura interna presumida ou proposta To-Be neste diagrama.
+
+Nas justificativas adicionais, o aluno associou FP3/FP4 ao risco de não obter acesso legítimo e aos aspectos de confidencialidade, integridade e disponibilidade. Essa motivação está registrada no blueprint e no transcript; não representa constatação de incidente de segurança. O ramo de orientação é opcional, pois o advogado pode não ter a dúvida presumida pelo modelo.

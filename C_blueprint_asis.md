@@ -1,6 +1,6 @@
 # Service Blueprint AS-IS — consulta pública do PJe de segundo grau do TRF1
 
-**Autor: Kin Modesto Sugai.** Elaborado com apoio do Codex/OpenAI em 07/12/2026, a partir da pesquisa v3, de duas auditorias reais pelo Gemini e de seis rodadas reais de entrevista. O diagrama derivado está em [D_diagrama_asis.md](D_diagrama_asis.md).
+**Autor: Kin Modesto Sugai.** Elaborado com apoio do Codex/OpenAI em 07/12/2026, a partir da pesquisa v3 e de duas auditorias reais pelo Gemini. A entrevista teve seis rodadas de escolha e seis complementações com justificativas em texto do aluno. O diagrama derivado está em [D_diagrama_asis.md](D_diagrama_asis.md).
 
 ## Serviço, consumidor e limites
 
@@ -47,18 +47,20 @@ Um resultado não localizado pode motivar reconferência de número, grau e cana
 
 **Prioridade escolhida pelo aluno em D6, rodada 6:** interpretação do resultado e do documento não disponível. Essa prioridade é analítica; não indica que FP3/FP4 tenham maior frequência ou gravidade medidas que FP2 ou FP5. Todos os demais pontos permanecem identificados.
 
+**Justificativa fornecida pelo aluno no complemento 6/6:** o usuário pode ficar sem acesso a documentos aos quais deveria ter acesso, preocupação que ele relaciona a confidencialidade, integridade e disponibilidade. Essa razão reforça a atenção ao acesso legítimo e à continuidade da busca, preservando o sigilo. Não se constatou direito de acesso em caso concreto nem incidente de segurança; a ausência de documento público, isoladamente, não comprova comprometimento dos três aspectos.
+
 ## Rastreabilidade das seis decisões
 
 | Decisão | Aplicação concreta |
 |---|---|
-| D1 | Sete etapas, com localizar portal e escolher canal em colunas distintas |
-| D2 | Interface/resposta em frontstage; triagem interna como H no backstage de E7 |
-| D3 | Dependências técnicas, judiciais e normativas distribuídas na camada de suporte, sem ação nova por busca |
-| D4 | Bifurcação de E6 entre documento disponível e necessidade de orientação, sem rotular restrição como defeito |
-| D5 | Busca voluntária de canais pelo portal; distinção entre suporte técnico e orientação documental ND |
-| D6 | Destaque de FP3/FP4 como riscos interpretativos não observados |
+| D1 | Sete etapas, com localizar portal e escolher canal em colunas distintas. Justificativa do aluno: são ações distintas; reuni-las pode confundir mais do que otimizar a experiência. Avaliação de modelagem, sem teste de usabilidade |
+| D2 | Interface/resposta em frontstage; triagem interna como H no backstage de E7. Justificativa do aluno: frontstage é a interface com que o usuário interage, distinguida da triagem interna. O funcionamento concreto da triagem não foi observado |
+| D3 | Dependências técnicas, judiciais e normativas distribuídas na camada de suporte, sem ação nova por busca. Justificativa do aluno: o usuário não deve precisar conhecer a divisão interna de repartições para procurar atendimento. Isso não equipara as competências dessas unidades |
+| D4 | Bifurcação de E6 entre documento disponível e necessidade de orientação, sem rotular restrição como defeito. Justificativa do aluno: o documento pode ser sigiloso, em vez de estar indisponível por falha técnica. Possibilidade explicativa, sem diagnóstico de caso concreto |
+| D5 | Busca voluntária de canais pelo portal; distinção entre suporte técnico e orientação documental ND. Justificativa do aluno: o advogado pode não ter a dúvida presumida; a necessidade de buscar atendimento não deve ser imposta pelo modelo |
+| D6 | Destaque de FP3/FP4 como riscos interpretativos não observados. Justificativa do aluno: possível falta de acesso legítimo a documentos, relacionada por ele a confidencialidade, integridade e disponibilidade. Sem incidente ou direito concreto comprovados |
 
-Perguntas e respostas: [C_grill_transcript.md](C_grill_transcript.md). Evidências, tratamentos de auditoria e limitações: [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md). As pesquisas históricas foram preservadas; esta matriz é a síntese posterior às seis respostas.
+Perguntas, escolhas e justificativas textuais: [C_grill_transcript.md](C_grill_transcript.md), em ordem cronológica, com respostas originais e sínteses do assistente identificadas separadamente. Evidências, tratamentos de auditoria e limitações: [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md). As pesquisas históricas foram preservadas; esta matriz incorpora a entrevista e sua complementação.
 
 ## Fontes e pendências
 
