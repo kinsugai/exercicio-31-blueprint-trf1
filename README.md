@@ -2,7 +2,7 @@
 
 Autor: Kin Modesto Sugai. Pesquisa com apoio do Codex/OpenAI e auditorias externas pelo Gemini. Atualizado em 07/12/2026.
 
-**Estado: nove artefatos preparados e entrevista complementada com seis justificativas textuais do aluno. Primeira prévia de 88/100 não submetida; preparado para nova avaliação.**
+**Estado: concluído, publicado e submetido. Nota oficial: 100/100, confirmada em `autograde notas`, em uma tentativa.**
 
 Mantém-se o serviço decidido na tarefa 2.1: consulta pública no PJe de segundo grau do TRF1, pelo portal institucional, por número conhecido, com advogado como consumidor principal. O objetivo inclui andamento e documento relacionado disponível publicamente. As seis decisões da entrevista específica da 3.1 definem sete etapas, camadas e linhas, bifurcação documental, busca voluntária de canais e prioridade dos riscos interpretativos.
 
@@ -26,5 +26,12 @@ A tentativa de observação do PJe não exibiu campos úteis no ambiente; não h
 
 ## Avaliação
 
-Primeira prévia: 88/100, sem submissão. O serviço atribuiu pontuação integral às pesquisas, auditorias, blueprint e diagrama; descontou quatro pontos do meta-prompt pela falta de pedidos explícitos sobre normas/evidências e oito da entrevista por respostas somente numéricas. O meta-prompt foi esclarecido com data e a pesquisa recebeu complemento correspondente, sem reescrever o histórico das auditorias. As seis justificativas foram recebidas diretamente do aluno e incorporadas ao blueprint, sem expansão fictícia das respostas numéricas. Será executada nova validação e a submissão oficial. `.autograde-exercise` contém somente `3.1`, em uma linha.
+Submissão realizada pelo CLI oficial `autograde validar 3.1` em **07/12/2026, às 22h08, horário de Brasília**. O serviço retornou `written=True`; o histórico oficial de `autograde notas` confirmou **100/100**, em uma tentativa. Todos os critérios receberam pontuação integral.
+
+- Identificador de submissão: `3ad95d4ea41847aa97369938f0cd0ea9`.
+- Commit dos artefatos avaliados: `d138eae6f674c904f635d9f3c2f122be43bbd121`.
+- Repositório público: https://github.com/kinsugai/exercicio-31-blueprint-trf1 .
+- O Mermaid publicado foi conferido no GitHub e renderizou sem erro.
+
+A primeira prévia de 88/100 não foi submetida. O meta-prompt foi esclarecido com data, a pesquisa recebeu complemento correspondente e o aluno forneceu seis justificativas textuais reais. A nova avaliação retornou 100/100 e foi a única submissão registrada. As auditorias históricas foram preservadas, sem expansão fictícia das respostas numéricas. `.autograde-exercise` contém somente `3.1`, em uma linha. Esta atualização registra o resultado; os nove artefatos avaliados foram preservados.
 
